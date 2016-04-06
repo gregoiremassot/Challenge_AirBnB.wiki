@@ -1,7 +1,5 @@
 ![](https://github.com/gregoiremassot/Challenge_AirBnB/blob/master/Screenshots/Screenshot_1.PNG)
 
-# Bonjour et bienvenue sur le dépôt "Challenge_AirBnB" !
-
 ## C'est quoi ?
 
 Le site kaggle.com est une plateforme de compétitions en Data Science. Les entreprises souhaitant embaucher des Data Scientists posent un problème sur la plateforme puis repèrent les bons candidats.
