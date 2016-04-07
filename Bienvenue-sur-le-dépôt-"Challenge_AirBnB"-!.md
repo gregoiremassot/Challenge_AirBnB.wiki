@@ -12,6 +12,6 @@ J'ai donc posté sur ce dépôt **le code que j'ai utilisé pour faire les préd
 
 Il s'agit d'un code R. J'utilise plusieurs _libraries_ dont _dplyr_ et la fameuse _xgboost_.
 
-## A quelle occasion ?
+## À quelle occasion ?
 
-J'ai participé à ce challenge seul du 30 Janvier 2016 jusqu'à la clôture le 11 Février.
+J'ai participé à ce challenge seul du 30 janvier 2016 jusqu'à la clôture le 11 février.
