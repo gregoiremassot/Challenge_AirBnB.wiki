@@ -7,7 +7,7 @@ Le site [kaggle.com](https://www.kaggle.com/) est une plateforme de compétition
 
 Airbnb a proposé un défi consistant à prédire la première destination de départ d'un utilisateur en fonction des informations collectées préalablement sur lui.
 
-J'ai donc posté sur ce dépôt *le code que j'ai utilisé pour faire les prédictions et finir 176/1463.*
+J'ai donc posté sur ce dépôt **le code que j'ai utilisé pour faire les prédictions et finir 176/1463.**
 ## Avec quels outils ?
 
 Il s'agit d'un code R. J'utilise plusieurs _libraries_ dont _dplyr_ et la fameuse _xgboost_.
