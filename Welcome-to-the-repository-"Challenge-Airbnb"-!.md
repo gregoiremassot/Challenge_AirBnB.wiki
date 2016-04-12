@@ -7,10 +7,10 @@ Kaggle.com is a data science contests website. Companies looking for talented Da
 
 Airbnb challenged the Kagglers with an interesting problem : predict the first destination of an user with the data he provided when he signed up and the tracking of his activity on Airbnb.
 
-## With which tools
+## With which tools ?
 
 It is an R code. I use libraries like _dplyr_ and the famous _xgboost_
 
-## To what occasion
+## To what occasion ?
 
 I took part in the challenge from January 30 to the end of the competition on February 11.
